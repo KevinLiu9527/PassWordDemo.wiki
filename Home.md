@@ -11,7 +11,7 @@
 * 	}
 </br>
 
-<br>**Step2:Add the dependenc:**</br>
+<br>**Step2:Add the dependency:**</br>
 <br>	
 * dependencies {
 * 	        compile 'com.github.KevinLiu9527:PassWordDemo:v1.0'
