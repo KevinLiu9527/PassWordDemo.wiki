@@ -4,14 +4,16 @@
 ![image](https://github.com/KevinLiu9527/PassWordDemo/blob/master/image/ezgif-1-d59d6fe12e.gif)
 <br>**Step1：Add it in your root build.gradle at the end of repositories:**</br>
 <br>
-allprojects {
-		repositories {
-			maven { url 'https://jitpack.io' }
-		}
-	}
+* allprojects {
+* 		repositories {
+* 			maven { url 'https://jitpack.io' }
+* 		}
+* 	}
 </br>
-<br>**Step2:Add the dependency**
-	 `dependencies {`
- 	        `compile 'com.github.KevinLiu9527:PassWordDemo:v1.0'`
- 	`}`
+
+<br>**Step2:Add the dependenc:**</br>
+<br>	
+* dependencies {
+* 	        compile 'com.github.KevinLiu9527:PassWordDemo:v1.0'
+*  }
 </br>
